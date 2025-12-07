@@ -1,0 +1,11 @@
+Functional Requirements:
+Record hits with optional user identifier (for unique counting)
+Support multiple counting modes: Total Hits, Unique Users, Both
+Query counts for configurable time windows
+Support multiple pages/endpoints simultaneously
+Time-bucket based storage for efficiency
+Non-Functional Requirements:
+Thread-safe concurrent operations
+Sharding for horizontal scalability
+Automatic cleanup of expired buckets
+Extensible metric types via Strategy pattern
